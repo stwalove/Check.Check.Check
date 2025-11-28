@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>南科廠區消防設備點檢入口</title>
+    <style>
+        /* CSS 樣式：美化介面 */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            margin: 0;
+            padding: 30px;
+        }
+        .container {
+            width: 100%;
+            max-width: 700px;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #1a73e8;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .building-section {
+            margin-bottom: 25px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .building-header {
+            background-color: #4285f4;
+            color: white;
+            padding: 15px;
+            font-size: 1.4em;
+            font-weight: bold;
+        }
+        .floor-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .floor-list li {
+            border-bottom: 1px solid #eee;
+        }
+        .floor-list li:last-child {
+            border-bottom: none;
+        }
+        .floor-list a {
+            display: block;
+            padding: 15px 20px;
+            text-decoration: none;
+            color: #3c4043;
+            font-size: 1.1em;
+            transition: background-color 0.3s;
+        }
+        .floor-list a:hover {
+            background-color: #e8f0fe;
+            color: #1a73e8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>南科廠區點檢作業入口</h1>
+        <p style="text-align: center; color: #5f6368;">請點選欲進行點檢之棟別與樓層，進入對應的 Google 表單。</p>
+
+        <div class="building-section">
+            <div class="building-header">🏢 A 棟 (滅火器/消防栓)</div>
+            <ul class="floor-list">
+                <li><a href="[A0_FORM_LINK]" target="_blank">B1F (地下一樓)</a></li>
+                <li><a href="[A1_FORM_LINK]" target="_blank">1F (一樓)</a></li>
+                <li><a href="[A2_FORM_LINK]" target="_blank">2F (二樓)</a></li>
+                <li><a href="[A1_FORM_LINK]" target="_blank">3F (三樓)</a></li>
+                <li><a href="[A2_FORM_LINK]" target="_blank">4F (四樓)</a></li>
+                <li><a href="[A1_FORM_LINK]" target="_blank">5F (五樓)</a></li>
+                <li><a href="https://forms.gle/rkGSb5iMbtrvzKFJA" target="_blank">6F (六樓)</a></li>
+                <li><a href="[A2_FORM_LINK]" target="_blank">頂樓 (頂樓)</a></li>
+                </ul>
+        </div>
+
+        <div class="building-section">
+            <div class="building-header">🏭 B 棟 (滅火器/消防栓)</div>
+            <ul class="floor-list">
+                <li><a href="[C1_FORM_LINK]" target="_blank">1F (一樓)</a></li>
+                <li><a href="[C2_FORM_LINK]" target="_blank">2F (二樓)</a></li>
+                <li><a href="[C2_FORM_LINK]" target="_blank">3F (三樓)</a></li>
+                <li><a href="https://forms.gle/Q3y6ToJbak6okEtn6" target="_blank">4F (四樓)</a></li>
+                <li><a href="[C2_FORM_LINK]" target="_blank">頂樓 (頂樓)</a></li>
+                </ul>
+        </div>
+
+        <div class="building-section">
+            <div class="building-header">🏭 C 棟 (滅火器/消防栓)</div>
+            <ul class="floor-list">
+                <li><a href="[A0_FORM_LINK]" target="_blank">B1F (地下一樓)</a></li>
+                <li><a href="[C1_FORM_LINK]" target="_blank">1F (一樓)</a></li>
+                <li><a href="[C2_FORM_LINK]" target="_blank">2F (二樓)</a></li>
+                <li><a href="[C1_FORM_LINK]" target="_blank">3F (三樓)</a></li>
+                <li><a href="[C2_FORM_LINK]" target="_blank">4F (四樓)</a></li>
+                <li><a href="[C1_FORM_LINK]" target="_blank">5F (五樓)</a></li>
+                <li><a href="[C2_FORM_LINK]" target="_blank">6F (六樓)</a></li>
+                </ul>
+      
+        </div>
+
+        <div class="building-section">
+            <div class="building-header">🏭 D 棟 (滅火器/消防栓)</div>
+            <ul class="floor-list">
+                <li><a href="[C1_FORM_LINK]" target="_blank">1F (一樓)</a></li>
+                </ul>
+        
+        </div>
+</body>
+</html>
